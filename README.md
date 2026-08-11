@@ -142,5 +142,5 @@ Master of Computer Applications | Aspiring Data Scientist
 
 ---
 
-my ane
+m
 ⭐ *If you found this project helpful, consider starring the repository!*  
