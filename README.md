@@ -142,5 +142,5 @@ Master of Computer Applications | Aspiring Data Scientist
 
 ---
 
-my anem is 
+my ane
 ⭐ *If you found this project helpful, consider starring the repository!*  
